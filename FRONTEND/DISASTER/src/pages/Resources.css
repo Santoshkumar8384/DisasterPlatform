@@ -1,0 +1,100 @@
+.resources-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.header-icon {
+  color: var(--accent-green);
+  margin-bottom: 1rem;
+}
+
+.resources-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.resource-card {
+  padding: 2rem;
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.resource-card:hover {
+  transform: translateY(-5px);
+}
+
+.resource-type-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--bg-secondary);
+  color: var(--accent-blue);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.resource-card h3 {
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+  padding-right: 4rem; /* so badge doesn't overlap text */
+}
+
+.resource-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.text-highlight {
+  color: var(--accent-green);
+  font-weight: 600;
+}
+
+.call-btn {
+  width: 100%;
+}
+
+.donation-panel {
+  padding: 3rem;
+  text-align: center;
+  border-radius: var(--border-radius-lg);
+  background: linear-gradient(135deg, var(--bg-glass) 0%, rgba(102, 252, 241, 0.05) 100%);
+}
+
+.donation-panel h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.donation-panel p {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.donation-actions {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .donation-actions {
+    flex-direction: column;
+  }
+}
